@@ -1,0 +1,19 @@
+cask "arpino" do
+  version "@VERSION@"
+  sha256 "@SHA256@"
+
+  url "https://github.com/packman86/arpino/releases/download/v#{version}/Arpino-#{version}.zip"
+  name "Arpino"
+  desc "Control the pointer from your keyboard"
+  homepage "https://github.com/packman86/arpino"
+
+  depends_on arch: :arm64
+  depends_on macos: :golden_gate
+
+  app "Arpino.app"
+
+  caveats <<~EOS
+    Arpino requires macOS 27.2 or later.
+    Open Arpino and follow Getting Started to set up pointer control.
+  EOS
+end
