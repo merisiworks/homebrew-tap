@@ -5,6 +5,7 @@
 ## Install
 
 ```sh
+brew tap merisiworks/tap
 brew trust --cask merisiworks/tap/arpino
 brew install --cask merisiworks/tap/arpino
 ```
