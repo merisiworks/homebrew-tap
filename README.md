@@ -1,9 +1,19 @@
 # Merisi Works Homebrew tap
 
-Arpino lets you point, click, drag and scroll on your Mac from the keyboard.
+[Arpino](https://github.com/packman86/arpino) lets you point, click, drag and scroll on your Mac from the keyboard. It requires Apple silicon and macOS 27.2 or later.
 
-**The first Homebrew release is in preparation.** Installation instructions will appear here when the signed, notarized download is available.
+## Install
 
-Arpino requires an Apple silicon Mac with macOS 27.2 or later. You grant permission to control the pointer in System Settings.
+```sh
+brew install --cask packman86/tap/arpino
+```
 
-[Merisi Works](https://merisi.works)
+Open Arpino from Applications and follow **Getting Started**. Read the [permissions guide](https://github.com/packman86/arpino/blob/main/INSTALL.md#permissions) or [try the tutorial](https://merisi.works/pages/arpino-tutorial).
+
+## Update
+
+Quit Arpino, then run `brew upgrade --cask packman86/tap/arpino`.
+
+## Uninstall
+
+Quit Arpino, then run `brew uninstall --cask arpino`. This keeps your settings.
