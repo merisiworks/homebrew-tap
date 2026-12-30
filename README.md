@@ -5,6 +5,7 @@
 ## Install
 
 ```sh
+brew trust --cask packman86/tap/arpino
 brew install --cask packman86/tap/arpino
 ```
 
