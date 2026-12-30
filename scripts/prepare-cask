@@ -9,7 +9,7 @@ sha=$(shasum -a 256 < "$1" | awk '{print $1}')
 root=$(cd "$(dirname "$0")/.." && pwd)
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
-url="https://github.com/packman86/arpino/releases/download/v$version/Arpino-$version.zip"
+url="https://github.com/merisiworks/arpino/releases/download/v$version/Arpino-$version.zip"
 curl -q --fail --location --proto '=https' --silent --show-error "$url" -o "$work/release.zip"
 echo "$sha  $work/release.zip" | shasum -a 256 -c -
 ditto -x -k "$work/release.zip" "$work/unpacked"

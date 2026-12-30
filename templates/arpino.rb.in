@@ -2,10 +2,10 @@ cask "arpino" do
   version "@VERSION@"
   sha256 "@SHA256@"
 
-  url "https://github.com/packman86/arpino/releases/download/v#{version}/Arpino-#{version}.zip"
+  url "https://github.com/merisiworks/arpino/releases/download/v#{version}/Arpino-#{version}.zip"
   name "Arpino"
   desc "Control the pointer from your keyboard"
-  homepage "https://github.com/packman86/arpino"
+  homepage "https://github.com/merisiworks/arpino"
 
   depends_on arch: :arm64
   depends_on macos: :golden_gate
